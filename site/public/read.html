@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>读金刚经 · 个人网站</title>
+  <link rel="icon" href="/favicon.ico" />
+  <link rel="stylesheet" href="/css/site.css" />
+</head>
+<body data-markdown="/content/notes.md" data-target="notes">
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="/">个人网站</a>
+      <nav>
+        <a href="/read.html">读金刚经</a>
+        <a href="/watch.html">看动画</a>
+        <a href="/messages.html">留言</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap page">
+    <p class="note"><a href="#sutra">跳到全文</a></p>
+    <article id="notes" class="prose">正在载入解释…</article>
+    <hr />
+    <article id="sutra" class="prose">正在载入全文…</article>
+  </main>
+  <footer class="site">
+    <div class="wrap">原文为鸠摩罗什译本，公有领域。</div>
+  </footer>
+  <script src="/js/site.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      loadMarkdown("/content/sutra.md", "sutra");
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>留言 · 个人网站</title>
+  <link rel="icon" href="/favicon.ico" />
+  <link rel="stylesheet" href="/css/site.css" />
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="/">个人网站</a>
+      <nav>
+        <a href="/read.html">读金刚经</a>
+        <a href="/watch.html">看动画</a>
+        <a href="/messages.html">留言</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap page">
+    <h1>留言</h1>
+    <p class="lead">写下想保存的话。内容存在本站数据库，不经过 Cursor。</p>
+    <form class="msg" id="messageForm">
+      <label for="name">称呼</label>
+      <input id="name" name="name" maxlength="30" required />
+      <label for="body">留言</label>
+      <textarea id="body" name="body" maxlength="500" required></textarea>
+      <button type="submit">保存留言</button>
+      <div class="status" id="messageStatus"></div>
+    </form>
+    <section id="messageList"></section>
+  </main>
+  <footer class="site">
+    <div class="wrap">请不要在留言里填写密码或其他敏感信息。</div>
+  </footer>
+  <script src="/js/site.js"></script>
+</body>
+</html>
