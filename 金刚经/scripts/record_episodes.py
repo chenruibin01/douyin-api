@@ -72,7 +72,7 @@ def record_episode(ep: int) -> Path:
     raw_video = Path(f"/tmp/{name}_raw.mp4")
     audio = Path(f"/tmp/{name}.m4a")
     final = OUT / f"{name}.mp4"
-    url = f"http://127.0.0.1:8765/animation/index.html?ep={ep}&record=1"
+    url = f"http://127.0.0.1:8080/animation/index.html?ep={ep}&record=1"
     user_dir = Path(f"/tmp/chrome-diamond-ep{ep}")
     default_dir = user_dir / "Default"
     default_dir.mkdir(parents=True, exist_ok=True)
